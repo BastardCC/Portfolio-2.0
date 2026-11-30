@@ -1,7 +1,6 @@
 import type { StaticImageData } from "next/image";
-import Doonation from "./assets/doonation.webp";
+import Donakely from "./assets/doonation.webp";
 import Eni from "./assets/eni.webp";
-import Etafa from "./assets/etafa.webp";
 import Faliana from "./assets/faliana.webp";
 import mTomady from "./assets/mtomady.webp";
 import SupportFlow from "./assets/support-flow.webp";
@@ -52,14 +51,23 @@ export const PROJECTS: ProjectItem[] = [
     image: Faliana,
   },
   {
-    title: "Etafa",
-    description: "Mentoring platform connecting mentors and mentees",
+    title: "Donakely",
+    description: "Donation platform for creators",
     category: "Web application",
-    tags: ["Next", "TypeScript", "Tailwind", "Chakra UI"],
+    tags: ["Next", "TypeScript", "Tailwind", "Nest"],
     bgColor: "#798e7b",
-    href: "#",
-    image: Etafa,
+    href: "https://doonation-front.vercel.app/",
+    image: Donakely,
   },
+  // {
+  //   title: "Etafa",
+  //   description: "Mentoring platform connecting mentors and mentees",
+  //   category: "Web application",
+  //   tags: ["Next", "TypeScript", "Tailwind", "Chakra UI"],
+  //   bgColor: "#798e7b",
+  //   href: "#",
+  //   image: Etafa,
+  // },
 ];
 
 export const PROJECTS_ALT: ProjectItem[] = [
